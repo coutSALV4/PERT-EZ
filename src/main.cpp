@@ -15,7 +15,7 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-#include "Tareas.h"
+#include "Tarea.h"
 #include <iostream>
 
 int main() {
@@ -23,11 +23,11 @@ int main() {
     int n;
     std::cout << "Ingrese la cantidad de tareas: "; std::cin >> n; std::cout << "\n";
 
-    Tareas tareas(n);
+    Tarea tarea(n);
 
-    tareas.ingresar_tareas();
+    tarea.ingresar_tareas();
 
-    tareas.mostrar_tareas();
+    tarea.mostrar_tareas();
 
     return 0;
 }
